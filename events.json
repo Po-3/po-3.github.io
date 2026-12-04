@@ -1,17 +1,18 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-04",
   "events": [
     {
-      "status": "confirmed",
+      "status": "done",
       "when": "2026年10月29日（木）午前2時（日本時間）",
-      "at": "2026-10-29T02:00:00+09:00",
       "sort": "2026-10-29",
       "kind": "発表",
-      "title": "Pro and tell（Mac・iPadの新製品）",
-      "expected": [
-        "タッチ操作・有機ELのMacBook Pro（M5 Pro／M5 Max）"
+      "title": "Pro and tell（MacBook Proの新製品）",
+      "confirmed": [
+        {
+          "t": "タッチ操作・有機ELのMacBook Pro（M5 Pro／M5 Max）",
+          "u": "https://www.apple-hacks.com/entry/macbook-pro-proled-xdr-touch-japan-price"
+        }
       ],
-      "note": "Appleが告知した報道関係者向けのApple Experienceです（米国10月28日午前10時・ロサンゼルス）。製品は報道ベースで、生中継の案内は10月20日時点でまだありません",
       "src": "https://www.apple-hacks.com/entry/apple-pro-and-tell-october-29-2am-japan"
     },
     {
@@ -172,18 +173,6 @@
         "Apple Watch Series 11"
       ],
       "src": "https://www.apple.com/jp/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max/"
-    },
-    {
-      "status": "done",
-      "when": "2026年10月29日",
-      "sort": "2026-10-29",
-      "kind": "プレスリリース",
-      "auto": true,
-      "title": "PROLED XDRディスプレイを搭載した画期的なMacBook Pro",
-      "confirmed": [
-        "PROLED XDRディスプレイを搭載した画期的なMacBook Pro"
-      ],
-      "src": "https://www.apple.com/jp/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/"
     }
   ],
   "archive": {
