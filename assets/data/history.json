@@ -1,5 +1,41 @@
 [
   {
+    "drawNumber": 2161,
+    "drawDate": "2026-12-07",
+    "numbers": [
+      3,
+      9,
+      13,
+      21,
+      40,
+      41
+    ],
+    "bonusNumber": 18,
+    "prizes": {
+      "1": {
+        "winners": 0,
+        "amount": 0
+      },
+      "2": {
+        "winners": 5,
+        "amount": 15555100
+      },
+      "3": {
+        "winners": 213,
+        "amount": 394300
+      },
+      "4": {
+        "winners": 10323,
+        "amount": 8500
+      },
+      "5": {
+        "winners": 176031,
+        "amount": 1000
+      }
+    },
+    "carryOver": 521051660
+  },
+  {
     "drawNumber": 2160,
     "drawDate": "2026-12-03",
     "numbers": [
