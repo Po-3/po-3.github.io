@@ -1,38 +1,38 @@
 [
   {
-    "drawNumber": 2161,
-    "drawDate": "2026-12-07",
+    "drawNumber": 2162,
+    "drawDate": "2026-12-10",
     "numbers": [
       3,
-      9,
-      13,
+      7,
+      10,
       21,
-      40,
-      41
+      23,
+      43
     ],
-    "bonusNumber": 18,
+    "bonusNumber": 32,
     "prizes": {
       "1": {
-        "winners": 0,
-        "amount": 0
+        "winners": 1,
+        "amount": 600000000
       },
       "2": {
-        "winners": 5,
-        "amount": 15555100
+        "winners": 7,
+        "amount": 10710000
       },
       "3": {
-        "winners": 213,
-        "amount": 394300
+        "winners": 303,
+        "amount": 267200
       },
       "4": {
-        "winners": 10323,
-        "amount": 8500
+        "winners": 15437,
+        "amount": 5500
       },
       "5": {
-        "winners": 176031,
+        "winners": 228181,
         "amount": 1000
       }
     },
-    "carryOver": 521051660
+    "carryOver": 170944688
   }
 ]
