@@ -59,10 +59,6 @@
   "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIQIC+N7Y56+36GA+5ZEMP\" rel=\"nofollow\">\n<img border=\"0\" width=\"728\" height=\"90\" alt=\"\" src=\"https://www26.a8.net/svt/bgt?aid=261214644039&wid=002&eno=01&mid=s00000014833001005000&mc=1\"></a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www12.a8.net/0.gif?a8mat=4BIQIC+N7Y56+36GA+5ZEMP\" alt=\"\">"
  ],
  [
-  "Parallels",
-  "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIPPW+2DRYY+49UM+674EP\" rel=\"nofollow\">\n<img border=\"0\" width=\"728\" height=\"90\" alt=\"\" src=\"https://www22.a8.net/svt/bgt?aid=261213620004&wid=002&eno=01&mid=s00000019939001041000&mc=1\"></a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www15.a8.net/0.gif?a8mat=4BIPPW+2DRYY+49UM+674EP\" alt=\"\">"
- ],
- [
   "CleanMyMac",
   "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIPPW+1SCD6+58P2+5ZEMP\" rel=\"nofollow\">\n<img border=\"0\" width=\"728\" height=\"90\" alt=\"\" src=\"https://www28.a8.net/svt/bgt?aid=261213620003&wid=002&eno=01&mid=s00000024455001005000&mc=1\"></a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www16.a8.net/0.gif?a8mat=4BIPPW+1SCD6+58P2+5ZEMP\" alt=\"\">"
  ],
